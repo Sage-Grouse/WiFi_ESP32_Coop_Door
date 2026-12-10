@@ -52,7 +52,11 @@ WiFi-enabled automated chicken coop door controller built on the ESP32. This pro
 
 This project uses a "Star Power" topology to safely step down a 12V battery/supply to a stable 5V for the logic board and motor driver, protecting the ESP32 from voltage spikes.
 
-![Coop Door Schematic](images/ESP32 Motor Control.png)
+![Coop Door Schematic](images/ESP32_Motor_Control.png)
+
+![Coop Door Perfboard Front](images/ESP32_Coop_Door_Wiring_F.png)
+
+![Coop Door Perfboard Front](images/ESP32_Coop_Door_Wiring_R.png)
 
 ### Pin Mapping
 
